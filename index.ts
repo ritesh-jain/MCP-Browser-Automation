@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import { McpBrowserServer } from './src/McpServer.js';
 
 const server = new McpBrowserServer();
